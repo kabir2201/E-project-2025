@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OceanGate | Product Detail</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../cssandjava/my.css">
+<link rel="shortcut icon" href="../images/logo.png" type="image/x-icon">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="top-item">
+      <i class="fa-solid fa-database"></i>
+      <span>Secure Data Storage</span>
+    </div>
+
+    <div class="top-item">
+      <span>Enterprise Grade • High Reliability</span>
+    </div>
+
+    <div class="top-item">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>Trusted Security</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <img src="../images/download.png" class="logo">
+
+  <div class="nav-links" id="navMenu">
+    <a href="../index.html">home</a>
+    <a href="#">Services</a>
+    <a href="#">About</a>
+    <a href="contect.html">Contact</a>
+  </div>
+
+  <div class="nav-icons">
+    <i class="fa-solid fa-magnifying-glass" onclick="openSearch()"></i>
+    <a href="#">Login</a>
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bars menu" onclick="toggleMenu()"></i>
+  </div>
+</nav>
+
+<div class="search-bar" id="searchBar">
+  <input type="text" id="searchInput" placeholder="Search OceanGate...">
+  <button onclick="clearSearch()">Clear</button>
+  <button onclick="closeSearch()">✕</button>
+</div>
+
+<div class="product-wrapper">
+
+  <div class="product-image">
+    <img src="../images/nas2.webp" alt="WD HDD">
+  </div>
+
+  <div class="product-info">
+    <h1>My Cloud Home - 2TB</h1>
+    <p class="model">Model:WDBVXC0020HWT-NESN</p>
+
+    <div class="rating">
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="fas fa-star"></i>
+      <i class="far fa-star"></i>
+      <span>4.6 (120 Reviews)</span>
+    </div>
+
+    <p class="price">$350</p>
+
+    <p class="short-desc">
+      Personal cloud storage for easy access and sharing. Automatic backup
+      for photos, videos, and files from all devices.
+    </p>
+
+    <div class="buttons">
+      <button class="buy-btn"><i class="fas fa-shopping-cart"></i> Buy Now</button>
+      <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+    </div>
+
+  <ul class="features">
+  <li>2TB Personal Cloud Storage</li>
+  <li>Automatic Backup for Photos, Videos, and Files</li>
+  <li>Access Files from Anywhere with My Cloud App</li>
+  <li>Easy Setup with USB and Ethernet Connectivity</li>
+  <li>Energy Efficient & Quiet Operation</li>
+  <li>Supports Multiple Devices Simultaneously</li>
+</ul>
+
+
+  </div>
+
+</div>
+
+<div class="specs">
+  <h2>Specifications</h2>
+
+  <table>
+    <tr>
+      <td>Product Type</td>
+      <td>Personal Cloud Storage / NAS</td>
+    </tr>
+    <tr>
+      <td>Storage Capacity</td>
+      <td>2TB</td>
+    </tr>
+    <tr>
+      <td>Form Factor</td>
+      <td>Desktop 1-Bay NAS</td>
+    </tr>
+    <tr>
+      <td>Processor</td>
+      <td>Marvell ARMADA 385 1.3 GHz Dual-Core</td>
+    </tr>
+    <tr>
+      <td>RAM</td>
+      <td>512MB DDR3</td>
+    </tr>
+    <tr>
+      <td>Connectivity</td>
+      <td>Gigabit Ethernet, USB 3.0</td>
+    </tr>
+    <tr>
+      <td>Supported Devices</td>
+      <td>Windows, macOS, iOS, Android</td>
+    </tr>
+    <tr>
+      <td>Remote Access</td>
+      <td>My Cloud App / Web Access</td>
+    </tr>
+    <tr>
+      <td>Energy Consumption</td>
+      <td>Minimal, Low Noise</td>
+    </tr>
+    <tr>
+      <td>Warranty</td>
+      <td>2-Year Limited Warranty</td>
+    </tr>
+  </table>
+</div>
+
+
+
+<!-- FOOTER -->
+<footer class="oceangate-footer">
+  <div class="footer-container">
+
+    <div class="wave-bg">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path
+          d="M0,224L60,208C120,192,240,160,360,170.7C480,181,600,235,720,240C840,245,960,203,1080,181.3C1200,160,1320,160,1380,170.7L1440,181L1440,0L0,0Z"
+          fill="#00B7B5"
+          fill-opacity="0.35">
+        </path>
+      </svg>
+    </div>
+
+    <div class="footer-brand">
+      <img src="../images/download.png">
+      <p>
+        OceanGate is an enterprise-focused data storage platform delivering
+        reliable, scalable, and high-capacity storage solutions.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Solutions</h3>
+      <ul>
+        <li><a href="#">Personal Storage</a></li>
+        <li><a href="#">Business Solutions</a></li>
+        <li><a href="#">Data Center</a></li>
+        <li><a href="#">Cloud Integration</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">About OceanGate</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-newsletter">
+      <h3>Join the Crew</h3>
+      <p>Get insights on next-gen storage and security.</p>
+
+      <div class="newsletter-box">
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 OceanGate. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../cssandjava/my.js"></script>
+</body>
+</html>

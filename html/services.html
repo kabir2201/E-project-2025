@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OceanGate | Services</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+
+
+:root{
+  --dark:#005461;
+  --primary:#018790;
+  --accent:#00B7B5;
+  --light:#F4F4F4;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  text-decoration: none;
+
+}
+
+body{
+  font-family:Poppins,sans-serif;
+  background:var(--light);
+}
+
+/* TOPBAR */
+.topbar{
+  background:var(--dark);
+  color:#eaffff;
+  font-size:13px;
+}
+
+.topbar-inner{
+  max-width:1200px;
+  margin:auto;
+  padding:8px 20px;
+  display:flex;
+  justify-content:space-between;
+}
+
+/* NAVBAR */
+.navbar{
+  background:#fff;
+  height:75px;
+  padding:0 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:999;
+  box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+  height:36px;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#000;
+  font-weight:600;
+}
+
+.nav-links a{
+  position: relative;
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  padding: 6px 0;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover{
+  color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.nav-links a:hover::after{
+  width: 100%;
+}
+
+
+.nav-icons{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.nav-icons i,
+.nav-icons a{
+  cursor:pointer;
+  text-decoration:none;
+  color:#000;
+  font-weight:600;
+}
+
+.nav-icons a{
+  cursor:pointer;
+  text-decoration:none;
+  color:#000;
+  font-weight:600;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-icons a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.3s ease;
+}
+.nav-icons a:hover{
+   color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.menu{
+  display:none;
+  font-size:22px;
+}
+
+/* SEARCH BAR */
+.search-bar{
+  height:75px;
+  background:#fff;
+  padding:0 40px;
+  display:none;
+  align-items:center;
+  gap:15px;
+  box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.search-bar input{
+  flex:1;
+  padding:12px 18px;
+  border:2px solid var(--accent);
+  border-radius:30px;
+  outline:none;
+}
+
+.search-bar button{
+  padding:10px 16px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+@media(max-width:900px){
+
+  .menu{
+    display:inline-block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:75px;
+    left:0;
+    width:100%;
+    background:#fff;
+    flex-direction:column;
+    align-items:center;
+    padding:20px 0;
+    display:none;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .topbar-inner{
+    flex-direction:column;
+    gap:6px;
+    text-align:center;
+  }
+}
+
+@media(min-width:901px){
+  .menu{
+    display:none !important;
+  }
+
+  .nav-links{
+    display:flex !important;
+    position:static;
+    flex-direction:row;
+    background:none;
+    padding:0;
+  }
+}
+
+:root{
+  --dark:#005461;
+  --primary:#018790;
+  --accent:#00B7B5;
+  --light:#F4F4F4;
+}
+
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg,#f6fbfb,#ffffff);
+}
+
+.services-hero-section{
+  position: relative;
+  height: 80vh;
+}
+
+.services-hero-section img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.services-hero-section::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.55);
+}
+
+.services-hero-content{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  z-index:2;
+  padding:20px;
+}
+
+.services-hero-content h1{
+  font-size:48px;
+  font-weight:700;
+}
+
+.services-hero-content p{
+  font-size:18px;
+  margin:15px 0 30px;
+}
+
+.services-hero-buttons{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.services-hero-buttons a{
+  padding:12px 32px;
+  border-radius:30px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.services-btn-primary{
+  background:var(--accent);
+  color:#003d3d;
+}
+
+.services-btn-outline{
+  border:2px solid var(--accent);
+  color:var(--accent);
+}
+
+.services-intro-section{
+  padding:80px 15px;
+  text-align:center;
+}
+
+.services-intro-section h2{
+  font-size:34px;
+  font-weight:700;
+  color:var(--dark);
+}
+
+.services-intro-section p{
+  max-width:750px;
+  margin:15px auto 0;
+  color:#555;
+}
+
+.services-card{
+  border:none;
+  border-radius:18px;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.services-card img{
+  height:200px;
+  object-fit:cover;
+}
+
+.services-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 35px rgba(0,183,181,0.35);
+}
+
+.services-features-section{
+  background:linear-gradient(135deg,#003f46,#005461);
+  padding:90px 0;
+  color:#fff;
+}
+
+.services-features-header{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+}
+
+.services-features-header h2{
+  font-size:36px;
+  font-weight:700;
+}
+
+.services-features-grid{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:30px;
+}
+
+.service-feature-card{
+  background:rgba(255,255,255,0.06);
+  border-radius:20px;
+  padding:35px 25px;
+  text-align:center;
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,0.15);
+  transition:0.4s;
+}
+
+.service-feature-card:hover{
+  transform:translateY(-12px);
+  box-shadow:0 20px 40px rgba(0,183,181,0.5);
+}
+
+.service-feature-card i{
+  font-size:48px;
+  color:var(--accent);
+  margin-bottom:20px;
+}
+
+.service-feature-card h4{
+  font-size:20px;
+  font-weight:600;
+}
+
+.service-feature-card p{
+  font-size:14px;
+  opacity:0.9;
+}
+
+.services-faq-section{
+  background:#f4fefe;
+  padding:80px 0;
+}
+
+.services-faq-section h2{
+  text-align:center;
+  font-weight:700;
+  margin-bottom:40px;
+  color:var(--dark);
+}
+
+.services-faq-section .accordion-item{
+  border:none;
+  border-radius:16px;
+  margin-bottom:18px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.services-faq-section .accordion-button{
+  background:var(--dark);
+  color:#fff;
+  padding:22px;
+  font-weight:500;
+}
+
+.services-faq-section .accordion-button:not(.collapsed){
+  background:var(--primary);
+}
+
+.services-faq-section .accordion-button::after{
+  display:none;
+}
+
+.services-faq-section .accordion-button i{
+  margin-left:auto;
+  transition:0.3s;
+}
+
+.services-faq-section .accordion-button:not(.collapsed) i{
+  transform:rotate(180deg);
+}
+
+.services-faq-section .accordion-body{
+  background:#fff;
+  font-size:15px;
+  line-height:1.7;
+}
+
+@media(max-width:768px){
+  .services-hero-content h1{font-size:28px;}
+}
+
+
+/* footer */
+
+.oceangate-footer {
+  background: linear-gradient(135deg, #005461, #018790);
+  color: #F4F4F4;
+  padding: 70px 0 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 40px;
+}
+
+.footer-brand img {
+  width: 170px;
+} 
+
+.footer-brand p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #e2f7f7;
+}
+
+.footer-links h3,
+.footer-newsletter h3 {
+  margin-bottom: 15px;
+  padding-left: 15px;
+  font-size: 18px;
+  color: #00B7B5;
+}
+
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: #F4F4F4;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #00B7B5;
+}
+
+.footer-newsletter p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.newsletter-box{
+  display:flex;
+  align-items:center;
+  background:#F4F4F4;
+  border-radius:30px;
+  overflow:hidden;
+  max-width:406px;
+  height: 50px;
+}
+
+.newsletter-box input{
+  flex:1;
+  height:100%;
+  padding-left: 12px;
+  border:none;
+  outline:none;
+  font-size:14px;
+}
+
+.newsletter-box button{
+  height:100%;
+  border:none;
+  background:#00B7B5;
+  color:#005461;
+  font-weight:600;
+  font-size:12px;
+  line-height:1;        
+  white-space:nowrap;
+  cursor:pointer;
+}
+
+.newsletter-box button:hover {
+  background: #018790;
+  color: #fff;
+}
+
+#footerMsg {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.footer-bottom {
+  margin-top: 60px;
+  padding: 20px;
+  background: #00424d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  margin-left: 500px;
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-icons a {
+  color: #F4F4F4;
+  margin-left: 15px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00B7B5;
+}
+
+
+
+
+.oceangate-footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.wave-bg {
+  position: absolute;
+  top: -90px;
+  left: 0;
+  width: 100%;
+  line-height: 0;
+}
+
+.wave-bg svg {
+  width: 200%;
+  height: 140px;
+  animation: waveFloat 14s linear infinite;
+}
+
+@keyframes waveFloat {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social-btn {
+  height: 44px;
+  width: 44px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative;
+  transition: width 0.4s ease;
+}
+
+.social-btn i {
+  color: #fff;
+  transition: opacity 0.25s ease;
+}
+
+.social-btn span {
+  position: absolute;
+  white-space: nowrap;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.social-btn:hover {
+  width: 130px;
+}
+
+.social-btn:hover i {
+  opacity: 0;
+}
+
+.social-btn:hover span {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.instagram { background: linear-gradient(45deg,#f58529,#dd2a7b,#8134af); }
+.facebook { background: #1877f2; }
+.twitter  { background: #000; }
+.linkedin { background: #0a66c2; }
+
+
+</style>
+</head>
+
+<body>
+
+
+  <!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="top-item">
+      <i class="fa-solid fa-database"></i>
+      <span>Secure Data Storage</span>
+    </div>
+    <div class="top-item">
+      <span>Enterprise Grade • High Reliability</span>
+    </div>
+    <div class="top-item">
+      <i class="fa-solid fa-shield-halved"></i>
+        <span>Trusted Security</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <img src="../images/download.png" class="logo">
+
+ <div class="nav-links" id="navMenu">
+    <a href="../index.html">Home</a>
+    <a href="compare.html">Compare</a>
+    <a href="GALLERY.HTML">Gallery</a>
+    <a href="../html/aboutus/about.html">About</a>
+  </div>
+
+  <div class="nav-icons">
+    <i class="fa-solid fa-magnifying-glass" onclick="openSearch()"></i>
+    <a href="../html/login.html">Login</a>
+    <i class="fa-solid fa-cart-shopping"></i>
+    <i class="fa-solid fa-bars menu" onclick="toggleMenu()"></i>
+  </div>
+</nav>
+
+<div class="search-bar" id="searchBar">
+  <input type="text" id="searchInput" placeholder="Search OceanGate...">
+  <button onclick="clearSearch()">Clear</button>
+  <button onclick="closeSearch()">✕</button>
+</div>
+
+<section class="services-hero-section">
+<img src="../images/servicebanner.jpeg">
+<div class="services-hero-content">
+  <div>
+    <h1>Hard Disk & Data Recovery Services</h1>
+    <p>Secure • Scalable • Enterprise-Grade Storage Solutions</p>
+    <div class="services-hero-buttons">
+      <a href="#" class="services-btn-primary">Get Services</a>
+      <a href="#" class="services-btn-outline">Emergency Recovery</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="services-intro-section">
+<h2>Our Storage & Recovery Services</h2>
+<p>Professional hard drive, SSD, and enterprise data recovery services designed to keep your business running without data loss.</p>
+</section>
+
+<div class="container my-5">
+<div class="row g-4">
+<div class="col-md-4" >
+  <div class="card services-card text-center">
+    <img src="../images/hhh1.jpg">
+    <div class="card-body">
+      <h6>Lyve Mobile Data Transfer</h6>
+      <p class="text-muted">Secure enterprise transfer</p>
+    </div>
+  </div>
+</div>
+<div class="col-md-4">
+  <div class="card services-card text-center">
+    <img src="../images/hh2.jpg">
+    <div class="card-body">
+      <h6>SSD Upgrade Service</h6>
+      <p class="text-muted">Boost performance</p>
+    </div>
+  </div>
+</div>
+<div class="col-md-4">
+  <div class="card services-card text-center">
+    <img src="../images/hhh3.jpg">
+    <div class="card-body">
+      <h6>Secure Backup</h6>
+      <p class="text-muted">Protect critical data</p>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+<section class="services-features-section">
+<div class="container">
+<div class="services-features-header">
+<h2>Enterprise Storage Features</h2>
+<p>Designed for performance, security, and global availability</p>
+</div>
+
+<div class="services-features-grid">
+<div class="service-feature-card"><i class="fa-solid fa-hard-drive"></i><h4>Hard Disk Repair</h4><p>Fix damaged drives</p></div>
+<div class="service-feature-card"><i class="fa-solid fa-database"></i><h4>Data Recovery</h4><p>Recover lost files</p></div>
+<div class="service-feature-card"><i class="fa-solid fa-bolt"></i><h4>SSD Upgrade</h4><p>Speed enhancement</p></div>
+<div class="service-feature-card"><i class="fa-solid fa-globe"></i><h4>Global Access</h4><p>Anytime anywhere</p></div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="services-faq-section">
+  <div class="container">
+    <h2>OCEANGATE Services FAQs</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq1"
+                data-bs-parent="#faqAccordion">
+          Q1. What are Ocean Gate Enterprise Storage Services?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq1" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Ocean Gate Enterprise Storage Services provide secure, scalable,
+            and high-performance storage solutions designed for businesses
+            handling large volumes of critical data.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq2"
+                data-bs-parent="#faqAccordion">
+          Q2. Who can benefit from Ocean Gate enterprise storage solutions?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Enterprises, data centers, IT companies, media houses, healthcare
+            organizations, and any business that requires reliable and
+            large-scale data storage can benefit from our solutions.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq3"
+                data-bs-parent="#faqAccordion">
+          Q3. How does Ocean Gate ensure data security?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Ocean Gate uses advanced encryption, strict access control,
+            secure authentication, and enterprise-grade data protection
+            technologies to keep your data safe from unauthorized access.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq4"
+                data-bs-parent="#faqAccordion">
+          Q4. Can Ocean Gate storage solutions scale with business growth?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq4" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, Ocean Gate enterprise storage solutions are fully scalable
+            and designed to grow seamlessly as your business data and
+            storage requirements increase.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq5"
+                data-bs-parent="#faqAccordion">
+          Q5. Does Ocean Gate support cloud and hybrid environments?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq5" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, Ocean Gate supports on-premises, cloud, and hybrid
+            infrastructures, giving businesses the flexibility to manage
+            data across multiple environments.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq6"
+                data-bs-parent="#faqAccordion">
+          Q6. Is technical support available?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq6" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, Ocean Gate provides professional technical support to
+            assist with setup, maintenance, data recovery, and emergency
+            storage situations.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#faq7"
+                data-bs-parent="#faqAccordion">
+          Q7. How reliable are Ocean Gate storage services?
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+
+        <div id="faq7" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Ocean Gate services are built with enterprise-grade hardware
+            and redundant systems to ensure maximum uptime, reliability,
+            and data availability.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- fotter -->
+
+<footer class="oceangate-footer">
+  <div class="footer-container">
+
+    <div class="wave-bg">
+  <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <path
+      d="M0,224L60,208C120,192,240,160,360,170.7C480,181,600,235,720,240C840,245,960,203,1080,181.3C1200,160,1320,160,1380,170.7L1440,181L1440,0L0,0Z"
+      fill="#00B7B5"
+      fill-opacity="0.35"
+    ></path>
+  </svg>
+</div>
+
+
+    <div class="footer-brand">
+      <img src="../images/download.png" alt="OceanGate Logo">
+      <p>
+        OceanGate is an enterprise-focused data storage platform delivering
+        reliable, scalable, and high-capacity storage solutions — from legacy
+        media to modern data-center infrastructure.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Solutions</h3>
+      <ul>
+        <li><a href="#">Personal Storage</a></li>
+        <li><a href="#">Business Solutions</a></li>
+        <li><a href="#">Data Center</a></li>
+        <li><a href="#">Cloud Integration</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">About OceanGate</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-newsletter">
+      <h3>Join the Crew</h3>
+      <p>
+        Join the crew, stay ahead of others with regular updates.
+        Get insights on next-gen storage, security, and performance.
+      </p>
+
+      <div class="newsletter-box">
+        <input type="email" id="footerEmail" placeholder="Enter your email">
+        <button onclick="subscribe()">Subscribe</button>
+      </div>
+
+      <span id="footerMsg"></span>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 OceanGate. All rights reserved.</p>
+
+    <div class="social-icons">
+
+  <a href="#" class="social-btn instagram">
+    <i class="fa-brands fa-instagram"></i>
+    <span>Instagram</span>
+  </a>
+
+  <a href="#" class="social-btn facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+    <span>Facebook</span>
+  </a>
+
+  <a href="#" class="social-btn twitter">
+    <i class="fa-brands fa-x-twitter"></i>
+    <span>X</span>
+  </a>
+
+  <a href="#" class="social-btn linkedin">
+    <i class="fa-brands fa-linkedin-in"></i>
+    <span>LinkedIn</span>
+  </a>
+
+</div>
+
+
+</footer>
+
+
+<script src="../cssandjava/my.js"></script>
+
+
+
+</body>
+</html>
